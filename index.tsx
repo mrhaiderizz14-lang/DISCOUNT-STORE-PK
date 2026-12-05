@@ -17,8 +17,7 @@ interface CartItem {
   quantity: number;
 }
 
-const WHATSAPP_NUMBER = '923000000000'; // اپنا WhatsApp نمبر (بغیر + اور صفر کے، جیسے 923001234567) لکھیں
-
+const WHATSAPP_NUMBER = '923157826520'; //
 const PRODUCTS: Product[] = [
   {
     id: 1,
