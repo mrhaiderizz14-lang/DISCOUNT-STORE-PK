@@ -1,0 +1,6 @@
+{
+  "name": "Discount Store PK",
+  "description": "Curated everyday tech, accessories, and lifestyle essentials at direct-to-consumer prices with Cash on Delivery across 230+ cities in Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
